@@ -34,7 +34,7 @@
     "embla-carousel-angular": "^20.0.0",
     "embla-carousel-autoplay": "^8.6.0",
     "ngx-scrollbar": "^19.1.5",
-    "postcss": "^8.5.10",
+    "postcss": "^8.5.25",
     "rxjs": "~7.8.0",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.4",
